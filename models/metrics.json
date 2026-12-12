@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "selected": {
+    "family": "Gradient boosting",
+    "params": {
+      "max_depth": 2,
+      "max_iter": 200
+    },
+    "cv_auc": 0.8464057423996689,
+    "cv_accuracy": 0.7988180079399522,
+    "train_auc": 0.8590503996121501,
+    "train_accuracy": 0.8098889313238263
+  },
+  "comparison": {
+    "Always answer 'stays'": {
+      "cv_accuracy": 0.7355208383560763,
+      "cv_auc": 0.5,
+      "train_accuracy": 0.7355208861781437
+    },
+    "Unrestricted random forest": {
+      "cv_accuracy": 0.7781974379992607,
+      "cv_auc": 0.8108990845413315,
+      "train_accuracy": 0.9980723820800239
+    },
+    "Logistic regression": {
+      "cv_auc": 0.8396830169602302,
+      "cv_accuracy": 0.7981013227895912,
+      "train_accuracy": 0.8015511995941518,
+      "params": {
+        "C": 1.0
+      }
+    },
+    "Random forest": {
+      "cv_auc": 0.8441007266368212,
+      "cv_accuracy": 0.7970241252390826,
+      "train_accuracy": 0.8188094317292023,
+      "params": {
+        "min_samples_leaf": 15
+      }
+    },
+    "Gradient boosting": {
+      "cv_auc": 0.8464057423996689,
+      "cv_accuracy": 0.7988180079399522,
+      "train_accuracy": 0.8098889313238263,
+      "params": {
+        "max_depth": 2,
+        "max_iter": 200
+      }
+    }
+  },
+  "test": {
+    "accuracy": 0.807168458781362,
+    "auc": 0.8509802057084899,
+    "majority_accuracy": 0.7354838709677419,
+    "train_accuracy": 0.8086785009861933,
+    "train_auc": 0.8573202819624985,
+    "recall_flagged": 0.9159891598915989,
+    "flagged_share": 0.5512544802867384
+  },
+  "bands": {
+    "lower": {
+      "share_of_people": 0.44874551971326165,
+      "actual_churn_rate": 0.04952076677316294
+    },
+    "moderate": {
+      "share_of_people": 0.2960573476702509,
+      "actual_churn_rate": 0.27602905569007263
+    },
+    "higher": {
+      "share_of_people": 0.25519713261648747,
+      "actual_churn_rate": 0.6292134831460674
+    }
+  },
+  "rows": 6972,
+  "test_rows": 1395,
+  "churn_rate": 0.26448651749856567,
+  "feature_stats": {
+    "tenure_months": {
+      "min": 1.0,
+      "max": 72.0,
+      "median": 29.0
+    },
+    "monthly_charges": {
+      "min": 18.25,
+      "max": 118.75,
+      "median": 70.5
+    }
+  }
+}
